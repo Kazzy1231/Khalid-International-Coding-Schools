@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #080c18;
+        color: #fff;
+        min-height: 100vh;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    header {
+        color: wheat;
+        border: solid whitesmoke;
+        padding: 20px;
+        box-shadow: 10px 10px 10px 0 rgba(148, 86, 86, 0.596);
+
+        /* Responsive navigation */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header button {
+        padding: 10px;
+        color: white;
+        background-color: #007bff;
+        border: solid #f4f6f9;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 0;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    .mm:hover {
+        transform: translateY(-5px);
+        box-shadow: 10px 10px 10px 0 rgb(128, 120, 120);
+    }
+
+    h1 {
+        margin-top: 20px;
+        text-align: center;
+        color: #f4f6f9;
+    }
+
+    p {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    hr {
+        border-color: #007bff;
+        border-style: solid;
+        margin-top: 15px;
+    }
+
+    @keyframes load {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    #hat {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #070b16;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: opacity .5s;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hat-logo {
+        font-size: 43px;
+        letter-spacing: 5px;
+        font-weight: 1000;
+        color: #e5f4f7;
+        text-shadow: 0 0 30px #0004ff88;
+    }
+
+    .hat-sub {
+        color: #8fa3c1;
+        margin-top: 12px;
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .loader {
+        height: 4px;
+        width: 130px;
+        background: #cbcfd6;
+        margin-top: 30px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    .loader:after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: #e00707;
+        animation: load 2s forwards;
+    }
+
+    #break {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #break img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    video {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    /* TABLET RESPONSIVENESS */
+    @media screen and (max-width: 768px) {
+
+        header {
+            padding: 15px;
+            gap: 8px;
+        }
+
+        header button {
+            font-size: 13px;
+            padding: 9px;
+        }
+
+        h1 {
+            font-size: 27px;
+        }
+
+        .hat-logo {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+    }
+
+    /* MOBILE PHONE RESPONSIVENESS */
+    @media screen and (max-width: 480px) {
+
+        header {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            padding: 12px;
+            gap: 10px;
+        }
+
+        header button {
+            width: 100%;
+            margin: 0;
+            padding: 12px 5px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: 24px;
+            padding: 0 10px;
+        }
+
+        p {
+            font-size: 14px;
+            padding: 0 10px;
+        }
+
+        .hat-logo {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hat-sub {
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+        }
+
+        #break img {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+    <form>
+        <header>
+            <button class="mm" formaction="index2.html" id="market">About Us</button>
+
+            <button class="mm" formaction="index3.html" id="lock">Login</button>
+
+            <button class="mm" id="mat" formaction="index4.html">Contact</button>
+
+            <button class="mm" id="mountain" formaction="index5.html">Online-Form/Registration</button>
+
+            <button class="mm" id="mountaina" formaction="index6.html">Fee Payment Portal</button>
+
+            <button class="mm" id="mon" formaction="index7.html">Branch/Division/Founder/Head Office</button>
+
+            <button class="mm" id="moni" formaction="index8.html">Our Rules And Regulations</button>
+        </header>
+
+        <div id="hat">
+            <h1 class="hat-logo">Khalid International Coding Schools</h1>
+
+            <p class="hat-sub">Knowledge Is The Right Way To Success</p>
+
+            <div class="loader"></div>
+        </div>
+
+        <h1>Khalid International Coding Schools</h1>
+
+        <p>Knowledge Is The Right Way To Success</p>
+
+        <p>Head Office: 56, Freeman Street, Lagos Island, Lagos</p>
+
+        <hr/>
+
+        <video src="school-video.mp4" muted autoplay loop controls></video>
+
+        <div id="break">
+            <img src="student.png" alt="Students learning coding">
+            <img src="student2.png" alt="Students practising coding">
+        </div>
+
+        <script>
+            window.addEventListener("load", () => {
+                setTimeout(() => {
+                    const hat = document.getElementById("hat");
+
+                    hat.style.opacity = "0";
+
+                    setTimeout(() => hat.remove(), 500);
+
+                }, 1900);
+            });
+        </script>
+
+    </form>
+
+</body>
+</html>

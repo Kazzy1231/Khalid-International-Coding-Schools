@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools - Rules and Regulations</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080c18;
+            color: #fff;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* LOADING SCREEN */
+        #hat {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: #070b16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity .5s;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .hat-logo {
+            font-size: clamp(22px, 5vw, 43px);
+            letter-spacing: 3px;
+            font-weight: 1000;
+            color: #e5f4f7;
+            text-shadow: 0 0 30px #0004ff88;
+        }
+
+        .hat-sub {
+            color: #8fa3c1;
+            margin-top: 12px;
+            letter-spacing: 3px;
+            font-size: 11px;
+        }
+
+        .loader {
+            height: 4px;
+            width: 130px;
+            background: #cbcfd6;
+            margin-top: 30px;
+            border-radius: 9px;
+            overflow: hidden;
+        }
+
+        .loader:after {
+            content: "";
+            display: block;
+            height: 100%;
+            background: #e00707;
+            animation: load 2s forwards;
+        }
+
+        @keyframes load {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        /* MAIN CONTENT */
+        #mm {
+            text-align: center;
+            color: #e5f4f7;
+            text-shadow: 0 0 30px #0004ff88;
+            font-size: clamp(24px, 4vw, 36px);
+            padding: 25px 15px;
+        }
+
+        hr {
+            border: 1px solid #e5f4f7;
+            margin: 0 20px 25px;
+        }
+
+        #y {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 30px 40px;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #e5f4f7;
+            text-shadow: 0 0 20px #0004ff88;
+            font-size: clamp(19px, 3vw, 25px);
+            margin-top: 30px;
+            margin-bottom: 12px;
+        }
+
+        ol {
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            color: #e5f4f7;
+            text-shadow: 0 0 15px #0004ff88;
+            font-size: 16px;
+            margin-bottom: 9px;
+        }
+
+        .final-text {
+            white-space: pre-line;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 15px;
+        }
+
+        /* BUTTON */
+        .button-area {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 12px 25px;
+            color: white;
+            background-color: blue;
+            border: 1px solid white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: .3s;
+        }
+
+        button:hover {
+            color: white;
+            transform: translateY(-3px);
+            background-color: rgb(99, 6, 6);
+        }
+
+        /* TABLETS */
+        @media (max-width: 768px) {
+            #y {
+                padding: 15px 22px 30px;
+            }
+
+            li, .final-text {
+                font-size: 15px;
+            }
+        }
+
+        /* PHONES */
+        @media (max-width: 480px) {
+            #mm {
+                padding: 20px 10px;
+            }
+
+            #y {
+                padding: 10px 16px 30px;
+            }
+
+            h2 {
+                font-size: 19px;
+                margin-top: 25px;
+            }
+
+            li {
+                font-size: 14px;
+                line-height: 1.6;
+            }
+
+            ol {
+                padding-left: 23px;
+            }
+
+            .final-text {
+                font-size: 14px;
+            }
+
+            button {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Rules And Regulations</p>
+        <div class="loader"></div>
+    </div>
+
+    <!-- PAGE HEADING -->
+    <h1 id="mm">Our Rules And Regulations</h1>
+    <hr>
+
+    <!-- RULES -->
+    <div id="y">
+
+        <h2>GENERAL CONDUCT</h2>
+        <ol>
+            <li>Every student must respect teachers, instructors, school administrators, and fellow students.</li>
+            <li>Fighting, bullying, harassment, and abusive language are strictly prohibited.</li>
+            <li>Students must maintain good behaviour both inside and outside the classroom.</li>
+            <li>Every student must obey the school's instructions and policies.</li>
+            <li>Damaging school property or equipment is prohibited.</li>
+        </ol>
+
+        <h2>ATTENDANCE AND PUNCTUALITY</h2>
+        <ol>
+            <li>Students must attend all scheduled classes.</li>
+            <li>Students are expected to arrive on time.</li>
+            <li>Any student who will be absent must inform the school or provide a valid reason.</li>
+            <li>Students must not leave the classroom without permission.</li>
+            <li>Regular attendance is important for academic progress.</li>
+        </ol>
+
+        <h2>CODING AND COMPUTER LAB RULES</h2>
+        <ol>
+            <li>Students must handle all computers, keyboards, mice, and other equipment carefully.</li>
+            <li>Installing unauthorized software on school computers is prohibited.</li>
+            <li>Students must not access harmful, illegal, or inappropriate websites.</li>
+            <li>Students must save their coding projects properly.</li>
+            <li>Students must not delete or modify another student's work without permission.</li>
+            <li>All coding assignments must be completed honestly.</li>
+            <li>Students are encouraged to ask questions whenever they encounter difficulties.</li>
+        </ol>
+
+        <h2>ASSIGNMENTS AND PROJECTS</h2>
+        <ol>
+            <li>All assignments must be submitted before or on the stated deadline.</li>
+            <li>Students must complete their own work.</li>
+            <li>Copying another student's project and presenting it as one's own is prohibited.</li>
+            <li>Students must participate in practical coding exercises.</li>
+            <li>Group projects must involve the active participation of all group members.</li>
+            <li>Students should accept corrections and feedback from instructors.</li>
+        </ol>
+
+        <h2>DRESS CODE AND PERSONAL HYGIENE</h2>
+        <ol>
+            <li>Students must dress neatly and appropriately.</li>
+            <li>Clothing with offensive words, images, or messages is not allowed.</li>
+            <li>Students must maintain personal cleanliness.</li>
+            <li>School identification cards should be worn when required.</li>
+        </ol>
+
+        <h2>RESPECT AND COMMUNICATION</h2>
+        <ol>
+            <li>Students must communicate politely with teachers and classmates.</li>
+            <li>Discrimination based on background, ability, or personal differences is prohibited.</li>
+            <li>Students must not disrupt lessons or distract others.</li>
+        </ol>
+
+        <h2>SAFETY AND SECURITY</h2>
+        <ol>
+            <li>Students must not share personal information with strangers online.</li>
+            <li>Students must not bring dangerous or prohibited items into the school.</li>
+            <li>Electrical equipment and computer accessories must be handled safely.</li>
+            <li>Any damaged equipment or security problem must be reported immediately.</li>
+            <li>Students must follow all safety instructions given by school authorities.</li>
+        </ol>
+
+        <h2>FINAL DECLARATION</h2>
+
+        <p class="final-text">Every student of Khalid International Coding Schools is expected to read, understand, and obey these rules and regulations.
+
+Our aim is to create a peaceful, safe, creative, and inspiring environment where every student can learn programming, develop problem-solving skills, and become a responsible technology innovator.
+
+Remember: Discipline, Creativity, Hard Work, and Respect are the keys to success.
+
+KHALID INTERNATIONAL CODING SCHOOLS
+
+Learn to Code, Create to Innovate, Build the Future!</p>
+
+        <div class="button-area">
+            <button type="button" onclick="goToFirstPage()">
+                First Page
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        function goToFirstPage() {
+            if (confirm("Are You Sure You Want To Go To First Page?")) {
+                window.location.href = "index.html";
+            }
+        }
+
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                const hat = document.getElementById("hat");
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+            }, 1900);
+        });
+    </script>
+
+</body>
+</html>

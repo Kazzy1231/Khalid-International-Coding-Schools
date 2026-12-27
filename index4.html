@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #080c18;
+        color: #fff;
+        min-height: 100vh;
+        width: 100%;
+        overflow-x: hidden;
+        padding: 15px;
+    }
+
+    div {
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    #pack {
+        width: 100%;
+        max-width: 550px;
+        border: solid white;
+        margin: 60px auto;
+        border-radius: 10px;
+        padding: 30px 20px;
+        box-shadow: 5px 5px 15px #115299c4;
+    }
+
+    h1 {
+        color: #007bff;
+        font-size: 25px;
+        margin: 25px 0 15px;
+    }
+
+    p {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 17px;
+        margin: 15px 0 30px;
+        overflow-wrap: anywhere;
+    }
+
+    a {
+        color: #4da3ff;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    button {
+        padding: 12px 25px;
+        color: white;
+        background-color: blue;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 20px auto;
+        border: 1px solid white;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        color: white;
+        transform: translateY(-5px);
+        background-color: rgb(99, 6, 6);
+        box-shadow: 5px 5px 10px #115299c4;
+    }
+
+    /* LOADING SCREEN */
+
+    #hat {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #070b16;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: opacity .5s;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hat-logo {
+        font-size: 43px;
+        letter-spacing: 5px;
+        font-weight: 1000;
+        color: #e5f4f7;
+        text-shadow: 0 0 30px #0004ff88;
+    }
+
+    .hat-sub {
+        color: #8fa3c1;
+        margin-top: 12px;
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .loader {
+        height: 4px;
+        width: 130px;
+        background: #cbcfd6;
+        margin-top: 30px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    @keyframes load {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    .loader:after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: #e00707;
+        animation: load 2s forwards;
+    }
+
+    /* TABLET RESPONSIVENESS */
+
+    @media screen and (max-width: 768px) {
+
+        #pack {
+            max-width: 500px;
+            padding: 25px;
+        }
+
+        .hat-logo {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media screen and (max-width: 480px) {
+
+        body {
+            padding: 10px;
+        }
+
+        #pack {
+            width: 100%;
+            padding: 20px 12px;
+            margin: 35px auto;
+        }
+
+        h1 {
+            font-size: 21px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+
+        button {
+            width: 90%;
+            padding: 12px;
+        }
+
+        .hat-logo {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hat-sub {
+            font-size: 10px;
+        }
+
+    }
+
+</style>
+</head>
+
+<body>
+
+<form>
+
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Contact</p>
+        <div class="loader"></div>
+    </div>
+
+    <div id="pack">
+
+        <h1>You Can Contact Us Through Our Email:</h1>
+
+        <p>
+            <a href="mailto:kareemkhalidtechcoder@gmail.com">
+                kareemkhalidtechcoder@gmail.com
+            </a>
+        </p>
+
+        <h1>Our Contact Number Is:</h1>
+
+        <p>
+            <a href="tel:07071078863">
+                07071078863
+            </a>
+        </p>
+
+        <button type="button"
+        onclick="if(confirm('Are You Sure You Wish To Go To The First Page?')) window.location.href='index.html'">
+            First Page
+        </button>
+
+    </div>
+
+    <script>
+
+        window.addEventListener("load", () => {
+
+            setTimeout(() => {
+
+                const hat = document.getElementById("hat");
+
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+
+            }, 1900);
+
+        });
+
+    </script>
+
+</form>
+
+</body>
+</html>

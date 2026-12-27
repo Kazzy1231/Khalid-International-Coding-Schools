@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools - Our Divisions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080c18;
+            color: #fff;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* LOADING SCREEN */
+        #hat {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: #070b16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity .5s;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .hat-logo {
+            font-size: clamp(22px, 5vw, 43px);
+            letter-spacing: 3px;
+            font-weight: 1000;
+            color: #e5f4f7;
+            text-shadow: 0 0 30px #0004ff88;
+        }
+
+        .hat-sub {
+            color: #8fa3c1;
+            margin-top: 12px;
+            letter-spacing: 3px;
+            font-size: 11px;
+        }
+
+        .loader {
+            height: 4px;
+            width: 130px;
+            background: #cbcfd6;
+            margin-top: 30px;
+            border-radius: 9px;
+            overflow: hidden;
+        }
+
+        .loader:after {
+            content: "";
+            display: block;
+            height: 100%;
+            background: #e00707;
+            animation: load 2s forwards;
+        }
+
+        @keyframes load {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        /* MAIN CONTENT */
+        #stone {
+            width: 100%;
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 25px;
+            border: 2px solid white;
+            border-radius: 10px;
+            background: #101a30;
+            line-height: 1.7;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: white;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+
+        h1 {
+            font-size: clamp(23px, 4vw, 32px);
+        }
+
+        h2 {
+            font-size: clamp(19px, 3vw, 25px);
+            margin-top: 25px;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        ol {
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            display: inline-block;
+            padding: 12px 20px;
+            color: white;
+            background-color: blue;
+            border: 1px solid white;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 15px 8px 10px;
+            font-size: 15px;
+            transition: .3s;
+        }
+
+        button:hover {
+            color: white;
+            transform: translateY(-3px);
+            background-color: rgb(99, 6, 6);
+        }
+
+        .button-area {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        /* TABLETS */
+        @media (max-width: 768px) {
+            #stone {
+                width: calc(100% - 30px);
+                margin: 25px auto;
+                padding: 20px;
+            }
+
+            p, li {
+                font-size: 15px;
+            }
+        }
+
+        /* PHONES */
+        @media (max-width: 480px) {
+            #stone {
+                width: calc(100% - 20px);
+                margin: 15px auto;
+                padding: 15px;
+            }
+
+            p {
+                font-size: 14px;
+                text-align: left;
+            }
+
+            li {
+                font-size: 14px;
+            }
+
+            h2 {
+                margin-top: 20px;
+            }
+
+            button {
+                width: 100%;
+                margin: 5px 0;
+            }
+
+            .button-area {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Branch/ Division/ Founder/ Head Office</p>
+        <div class="loader"></div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="stone">
+
+        <h1>About Our Divisions</h1>
+
+        <p>
+            <b>Khalid International Coding Schools</b> is a growing international
+            coding education institution with divisions across different parts
+            of the world. Our mission is to make quality coding and technology
+            education accessible to children and young learners, wherever they are.
+        </p>
+
+        <p>
+            We operate through our international branches, with our main Head
+            Office located in Lagos State, Nigeria. Each division works together
+            to provide students with quality coding education, practical technology
+            skills, creativity, and problem-solving abilities.
+        </p>
+
+        <h2>Our International Divisions</h2>
+
+        <ol>
+            <li>Nigeria – Head Office: Lagos State, Nigeria.</li>
+            <li>United States (USA): Our US division.</li>
+            <li>Argentina: Our Argentina division.</li>
+            <li>United Kingdom (UK): Our UK division.</li>
+            <li>Saudi Arabia: Our Saudi Arabia division.</li>
+            <li>Ghana: Our Ghana division.</li>
+        </ol>
+
+        <h2>Our Global Commitment</h2>
+
+        <p>
+            At Khalid International Coding Schools, we believe that technology
+            has no boundaries. Our international divisions are united by one
+            vision: to empower the next generation of innovators, programmers,
+            and technology leaders.
+        </p>
+
+        <h2>The Founder</h2>
+
+        <p>
+            The Founder of Khalid International Coding Schools is Prof. H.S.E.,
+            B.Sc. in Web Development, Mr Kareem Khalid, a qualifying student in
+            the University of Ilorin, Department of Science. Together with his
+            teacher and mentor, Mr Ibrahim Musa, he founded the school in 2019
+            to help young minds learn about coding. Read more in the About Us
+            section of the school.
+        </p>
+
+        <h2>
+            Khalid International Coding Schools – One School, One Vision,
+            A World of Young Programmers!
+        </h2>
+
+        <p>
+            For More Enquiries Call: 07071078863 or Through Our Email:
+            kareemkhalidrechcoder@gmail.com
+        </p>
+
+        <div class="button-area">
+            <button type="button" onclick="goToPage('index.html')">
+                First Page
+            </button>
+
+            <button type="button" onclick="goToPage('index2.html')">
+                About Us
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        function goToPage(page) {
+            if (confirm("Are You Sure You Want To Continue?")) {
+                window.location.href = page;
+            }
+        }
+
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                const hat = document.getElementById("hat");
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+            }, 1900);
+        });
+    </script>
+
+</body>
+</html>

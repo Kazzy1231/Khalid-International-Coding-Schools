@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #080c18;
+        color: #fff;
+        min-height: 100vh;
+        width: 100%;
+        overflow-x: hidden;
+        padding: 15px;
+    }
+
+    /* REGISTRATION BOX */
+
+    #mad-dog {
+        width: 100%;
+        max-width: 650px;
+        border: 1px solid white;
+        background-color: #080c18;
+        height: auto;
+        margin: 30px auto;
+        border-radius: 10px;
+        padding: 25px;
+        box-shadow: 5px 5px 15px #115299c4;
+    }
+
+    h1 {
+        text-align: center;
+        color: #007bff;
+        margin: 15px;
+    }
+
+    li {
+        margin-bottom: 18px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+
+    ol {
+        padding-left: 25px;
+    }
+
+    /* INPUT FIELDS */
+
+    input, select, textarea {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        margin-top: 6px;
+        border: 1px solid #007bff;
+        border-radius: 5px;
+        outline: none;
+        font-size: 14px;
+        background: white;
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border: 2px solid #007bff;
+        box-shadow: 0 0 5px #007bff;
+    }
+
+    textarea {
+        min-height: 110px;
+        resize: vertical;
+    }
+
+    /* BUTTONS */
+
+    button {
+        display: block;
+        width: 80%;
+        max-width: 300px;
+        margin: 20px auto;
+        padding: 12px 20px;
+        cursor: pointer;
+        border: 1px solid white;
+        background-color: blue;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 5px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: translateY(-5px);
+        color: white;
+        background-color: rgb(99, 6, 6);
+        box-shadow: 5px 5px 10px #115299c4;
+    }
+
+    p {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 15px 5px;
+    }
+
+    /* LOADING SCREEN */
+
+    #hat {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #070b16;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: opacity .5s;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hat-logo {
+        font-size: 43px;
+        letter-spacing: 5px;
+        font-weight: 1000;
+        color: #e5f4f7;
+        text-shadow: 0 0 30px #0004ff88;
+    }
+
+    .hat-sub {
+        color: #8fa3c1;
+        margin-top: 12px;
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .loader {
+        height: 4px;
+        width: 130px;
+        background: #cbcfd6;
+        margin-top: 30px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    @keyframes load {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    .loader:after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: #e00707;
+        animation: load 2s forwards;
+    }
+
+    /* TABLET RESPONSIVENESS */
+
+    @media screen and (max-width: 768px) {
+
+        #mad-dog {
+            max-width: 600px;
+            padding: 20px;
+        }
+
+        .hat-logo {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+    }
+
+    /* MOBILE PHONE RESPONSIVENESS */
+
+    @media screen and (max-width: 480px) {
+
+        body {
+            padding: 10px;
+        }
+
+        #mad-dog {
+            width: 100%;
+            padding: 15px;
+            margin: 15px auto;
+        }
+
+        .hat-logo {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hat-sub {
+            font-size: 10px;
+        }
+
+        h1 {
+            font-size: 23px;
+        }
+
+        label {
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            max-width: none;
+            font-size: 14px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+    }
+
+</style>
+</head>
+
+<body>
+
+<form action="https://formspree.io/f/xljngjyb" method="post">
+
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Online-Form/Registration</p>
+        <div class="loader"></div>
+    </div>
+
+    <div id="mad-dog">
+
+        <h1>Student Registration Form</h1>
+
+        <ol>
+
+            <li>
+                <label>Name Of Student</label>
+                <input name="First Name Of Student" type="text"
+                placeholder="First Name Of Student" required>
+
+                <input type="text" name="Last Name Of Student"
+                placeholder="Last Name" required>
+            </li>
+
+            <li>
+                <label>Name Of Guardian</label>
+                <input type="text" name="First Name Of Guardian"
+                placeholder="First Name Of Guardian" required>
+
+                <input name="Last Name Of Guardian" type="text"
+                placeholder="Last Name Of Guardian">
+            </li>
+
+            <li>
+                <label>Relationship With Student</label>
+                <input type="text" name="Relationship With Student"
+                placeholder="Relationship With Student" required>
+            </li>
+
+            <li>
+                <label>Guardian Phone Number</label>
+                <input type="tel" placeholder="Input Guardian Phone Number"
+                name="Guardian Phone Number" maxlength="11" required>
+            </li>
+
+            <li>
+                <label>Guardian Email</label>
+                <input type="email" name="Guardian Email"
+                placeholder="Input Guardian Email" required>
+            </li>
+
+            <li>
+                <label>Gender</label>
+                <select name="Gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </li>
+
+            <li>
+                <label>Student Email</label>
+                <input type="email" name="Student Email"
+                placeholder="Input Email" required>
+            </li>
+
+            <li>
+                <label>Home Address</label>
+                <input type="text" name="Home Address"
+                placeholder="Input Home Address" required>
+            </li>
+
+            <li>
+                <label>State Of Origin</label>
+                <input type="text" name="State Of Origin"
+                placeholder="Input State Of Origin" required>
+            </li>
+
+            <li>
+                <label>Local Government</label>
+                <input type="text" name="Local Government"
+                placeholder="Input Local Government" required>
+            </li>
+
+            <li>
+                <label>Religion</label>
+                <input type="text" name="Religion"
+                placeholder="Input Religion" required>
+            </li>
+
+            <li>
+                <label>Last School</label>
+                <input type="text" name="Last School"
+                placeholder="Last School">
+            </li>
+
+            <li>
+                <label>Have You Ever Learnt Web Development?</label>
+                <select name="Have You Ever Learn Web Development?">
+                    <option value="">Select Answer</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+            </li>
+
+            <li>
+                <label>Type Of Course</label>
+                <select name="Type of Course">
+                    <option value="">Select Course</option>
+                    <option>Web Development: Frontend & Backend</option>
+                    <option>Scratch</option>
+                    <option>Graphic Design</option>
+                    <option>Desktop Publishing</option>
+                </select>
+            </li>
+
+            <li>
+                <label>Aim Of Coming To This School</label>
+                <textarea name="Aim Of Coming This School"
+                placeholder="Tell us your aim of coming to this school (maximum 300 characters)"
+                maxlength="300"></textarea>
+            </li>
+
+            <li>
+                <label>Age</label>
+                <input name="Age" type="number"
+                placeholder="Input Your Age">
+            </li>
+
+            <li>
+                <label>Genotype</label>
+                <input name="Genotype" type="text"
+                placeholder="Input Your Genotype">
+            </li>
+
+            <li>
+                <label>NIN Number</label>
+                <input name="NIN Number" type="text"
+                placeholder="Input Your NIN Number">
+            </li>
+
+            <li>
+                <label>Complexion</label>
+                <input name="Complexion" type="text"
+                placeholder="Input Your Type Of Complexion">
+            </li>
+
+        </ol>
+
+        <button type="submit">Click To Submit</button>
+
+        <p>
+            Hint: After you click Submit, follow the instructions
+            displayed on the submission page. You can then return
+            to use the Fee Payment Portal.
+        </p>
+
+        <button type="button"
+        onclick="if(confirm('Are you sure you want to go to the First Page?')) window.location.href='index.html'">
+            First Page
+        </button>
+
+        <button type="button" id="iii"
+        onclick="window.location.href='index6.html'">
+            Fee Payment Portal
+        </button>
+
+    </div>
+
+    <script>
+
+        window.addEventListener("load", () => {
+
+            setTimeout(() => {
+
+                const hat = document.getElementById("hat");
+
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+
+            }, 1900);
+
+        });
+
+    </script>
+
+</form>
+
+</body>
+</html>

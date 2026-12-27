@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools - Web Development Payment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080c18;
+            color: #fff;
+            min-height: 100vh;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* LOADING SCREEN */
+        #hat {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: #070b16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            transition: opacity .5s;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .hat-logo {
+            font-size: clamp(22px, 5vw, 43px);
+            letter-spacing: 3px;
+            font-weight: 1000;
+            color: #e5f4f7;
+            text-shadow: 0 0 30px #0004ff88;
+        }
+
+        .hat-sub {
+            color: #8fa3c1;
+            margin-top: 12px;
+            letter-spacing: 3px;
+            font-size: 11px;
+        }
+
+        .loader {
+            height: 4px;
+            width: 130px;
+            background: #cbcfd6;
+            margin-top: 30px;
+            border-radius: 9px;
+            overflow: hidden;
+        }
+
+        .loader:after {
+            content: "";
+            display: block;
+            height: 100%;
+            background: #e00707;
+            animation: load 2s forwards;
+        }
+
+        @keyframes load {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        /* PAYMENT INFORMATION */
+        #mad-dog {
+            width: calc(100% - 30px);
+            max-width: 650px;
+            border: 2px solid white;
+            background-color: #101a30;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px #007bff33;
+        }
+
+        #mad-dog p {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        /* PAYMENT AMOUNT */
+        .amount {
+            font-size: 23px !important;
+            font-weight: bold;
+            color: #00e5ff !important;
+        }
+
+        /* BUTTON */
+        .button-area {
+            display: flex;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 12px 30px;
+            cursor: pointer;
+            border: 1px solid aqua;
+            background-color: #e00707;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: .3s;
+        }
+
+        button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(83, 25, 219, 0.767);
+        }
+
+        /* TABLETS */
+        @media (max-width: 768px) {
+            #mad-dog {
+                max-width: 600px;
+                padding: 25px;
+            }
+
+            #mad-dog p {
+                font-size: 15px;
+            }
+        }
+
+        /* PHONES */
+        @media (max-width: 480px) {
+            #mad-dog {
+                width: calc(100% - 20px);
+                margin: 20px auto;
+                padding: 18px 13px;
+            }
+
+            #mad-dog p {
+                font-size: 14px;
+                line-height: 1.6;
+                margin-bottom: 15px;
+            }
+
+            .amount {
+                font-size: 19px !important;
+            }
+
+            button {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Desktop Publishing  Fee Payment Form</p>
+        <div class="loader"></div>
+    </div>
+    <div id="mad-dog">
+
+        <p class="amount">Amount To Be Paid:₦355,000</p>
+
+        <p>
+            Amount To Be Paid In Word:Three Hundred And Fifty Five Thousand Naira
+        </p>
+        <p>Account No: 8903042310</p>
+
+        <p>Bank: Palmpay</p>
+
+        <p>
+            Account Name: Albarika Computer Limited Or Musa Ibrahim
+        </p>
+
+        <p>
+            Hint: Send the screenshot of the payment receipt and put your
+            child's full name and the code that is sent to your email in the
+            narration box before sending the money.
+        </p>
+
+        <p>Email: kareemkhalidtechcoder@gmail.com</p>
+
+        <div class="button-area">
+            <button type="button" onclick="goToFirstPage()">
+                First Page
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        function goToFirstPage() {
+            alert("You Will Receive Information On When You Should Start Your Online Class If You Have Paid And The School Has Received The Screenshot And Alert.");
+
+            window.location.href = "index.html";
+        }
+
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                const hat = document.getElementById("hat");
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+            }, 1900);
+        });
+    </script>
+
+</body>
+</html>

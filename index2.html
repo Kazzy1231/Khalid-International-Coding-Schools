@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #080c18;
+        color: #fff;
+        min-height: 100vh;
+        width: 100%;
+        overflow-x: hidden;
+        padding: 15px;
+    }
+
+    h1 {
+        color: #007bff;
+        text-align: center;
+        margin: 15px 0;
+    }
+
+    h2 {
+        color: #007bff;
+        margin: 20px 15px 10px;
+        font-size: 22px;
+    }
+
+    p {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.7;
+        font-size: 16px;
+        margin: 12px 15px;
+    }
+
+    ul {
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.8;
+        padding-left: 45px;
+        margin: 10px 15px;
+    }
+
+    hr {
+        border-color: #007bff;
+        border-style: solid;
+        margin: 15px 0 25px;
+    }
+
+    #become {
+        border: solid white;
+        border-radius: 10px;
+        border-color: white;
+        box-shadow: 10px 10px 10px 10px #115299c4;
+
+        /* Responsive container */
+        width: 100%;
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    button {
+        display: block;
+        padding: 12px 25px;
+        color: black;
+        background-color: blue;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 25px auto;
+        border: none;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        color: white;
+        transform: translateY(-5px);
+        background-color: rgb(99, 6, 6);
+    }
+
+    /* LOADING SCREEN */
+
+    #hat {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #070b16;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: opacity .5s;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hat-logo {
+        font-size: 43px;
+        letter-spacing: 5px;
+        font-weight: 1000;
+        color: #e5f4f7;
+        text-shadow: 0 0 30px #0004ff88;
+    }
+
+    .hat-sub {
+        color: #8fa3c1;
+        margin-top: 12px;
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .loader {
+        height: 4px;
+        width: 130px;
+        background: #cbcfd6;
+        margin-top: 30px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    @keyframes load {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    .loader:after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: #e00707;
+        animation: load 2s forwards;
+    }
+
+    /* TABLET RESPONSIVENESS */
+
+    @media screen and (max-width: 768px) {
+
+        #become {
+            width: 100%;
+            padding: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+
+        p {
+            font-size: 15px;
+        }
+
+        .hat-logo {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+    }
+
+    /* MOBILE PHONE RESPONSIVENESS */
+
+    @media screen and (max-width: 480px) {
+
+        body {
+            padding: 10px;
+        }
+
+        h1 {
+            font-size: 23px;
+        }
+
+        h2 {
+            font-size: 19px;
+            margin: 18px 5px 8px;
+        }
+
+        #become {
+            width: 100%;
+            padding: 12px;
+            margin: 15px auto;
+            box-shadow: 3px 3px 8px 3px #115299c4;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 10px 5px;
+            overflow-wrap: anywhere;
+        }
+
+        ul {
+            font-size: 14px;
+            padding-left: 25px;
+            margin: 10px 5px;
+        }
+
+        button {
+            width: 90%;
+            padding: 13px;
+            font-size: 14px;
+        }
+
+        .hat-logo {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hat-sub {
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<form>
+
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">About Us</p>
+        <div class="loader"></div>
+    </div>
+
+    <h1>About Khalid International Coding Schools</h1>
+
+    <hr/>
+
+    <div id="become">
+
+        <p>
+            Welcome to Khalid International Coding Schools, a technology-focused educational institution founded in 2026 by Mr. Kareem Khalid, a professional in programming languages.
+            Our school was established with a clear
+        </p>
+
+        <h2>Mission:</h2>
+
+        <p>
+            To make every child understand programming languages and learn how to use technology in the right and productive way.
+            Khalid International Coding Schools has six branches across Lagos Island, along with one Head Office, providing learners with access to quality coding education and practical technology training.
+        </p>
+
+        <h2>Who We Are:</h2>
+
+        <p>
+            We help aspiring programmers move beyond tutorials and learn how to build real software. Whether you are writing your first lines of code or developing advanced skills for a future technology career, our courses focus on practical knowledge and skills that can be applied in the real world.
+            Inside our school portal, learners can follow structured learning paths, work on hands-on projects, receive feedback from experienced instructors, and track their progress step by step.
+            We keep our classes focused, supportive, interactive, and based on how modern technology teams develop and deliver software.
+        </p>
+
+        <h2>Our Learning Environment:</h2>
+
+        <p>
+            We believe coding should not feel intimidating. Our school provides a welcoming and friendly learning environment where beginners can discover how technology works by building games, websites, applications, and other exciting digital projects from scratch.
+            Through guided lessons, live support, and interactive coding challenges, students develop problem-solving abilities, creativity, logical thinking, and essential technical skills.
+        </p>
+
+        <h2>Our Goal:</h2>
+
+        <p>
+            To give every learner the knowledge, confidence, and opportunity to create something they can be proud of.
+        </p>
+
+        <h2>Our Mission:</h2>
+
+        <p>
+            To make programming education accessible to every child and equip young learners with the knowledge and practical skills to use technology positively, creatively, and responsibly.
+        </p>
+
+        <h2>Our Vision:</h2>
+
+        <p>
+            To become one of the leading coding schools in Nigeria and beyond, producing creative programmers, skilled software developers, and future technology leaders.
+        </p>
+
+        <h2>Our Core Values:</h2>
+
+        <ul>
+            <li>Creativity: Encouraging students to turn ideas into reality.</li>
+            <li>Innovation: Inspiring learners to discover new ways of solving problems.</li>
+            <li>Excellence: Maintaining high standards in coding education.</li>
+            <li>Discipline: Promoting dedication and commitment to learning.</li>
+            <li>Teamwork: Encouraging students to learn and build together.</li>
+            <li>Integrity: Teaching students to use technology responsibly.</li>
+        </ul>
+
+        <h2>What We Teach:</h2>
+
+        <ul>
+            <li>Web Development</li>
+            <li>Scratch</li>
+            <li>Graphic Design</li>
+            <li>Desktop Publishing</li>
+        </ul>
+
+        <h2>Our Promise:</h2>
+
+        <p>
+            At Khalid International Coding Schools, we believe every child has the potential to become a creator, innovator, and problem-solver.
+            We are not just teaching children how to write code; we are preparing them to build the future.
+            Khalid International Coding Schools — Learn to Code, Create to Innovate, Build the Future!
+        </p>
+
+        <p>
+            For More Enquiries Call: 07071078863 or Through Our Email:
+            kareemkhalidrechcoder@gmail.com
+        </p>
+
+        <button type="submit" formaction="index.html"
+        onclick="return confirm('Are You Sure You Want To Go To First Page?')">
+            First Page
+        </button>
+
+    </div>
+
+    <script>
+        window.addEventListener("load", () => {
+
+            setTimeout(() => {
+
+                const hat = document.getElementById("hat");
+
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+
+            }, 1900);
+
+        });
+    </script>
+
+</form>
+
+</body>
+</html>

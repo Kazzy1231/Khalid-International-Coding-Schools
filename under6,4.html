@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+</head>
+<style>
+ p{
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+ }
+  #hat{
+ position: fixed;
+ inset: 0;
+ z-index: 100;
+ background: #070b16;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ transition: opacity .5s;
+  }
+  .hat-logo{
+    font-size: 43px;
+    letter-spacing: 5px;
+    font-weight: 1000;
+    color: #e5f4f7;
+    text-shadow: 0 0 30px #0004ff88;
+  }
+  .hat-sub{
+    color: #8fa3c1;
+    margin-top: 12px;
+    letter-spacing: 3px;
+    font-size: 11px;
+  } 
+    .loader{
+    height: 4px;
+    width: 130px;
+    background: #cbcfd6;
+    margin-top: 30px;
+    border-radius: 9px;
+    overflow: hidden;
+  }
+  .loader:after{
+    content: "";
+    display: block;
+    height: 100%;
+    background: #e00707;
+    animation: load 2s forwards;
+  }
+        @keyframes load{
+    from{width: 0}to{width: 100%}
+  }
+  @media(max-width:600px){
+    main{padding: 13px;}
+  }
+    body{
+    background: #080c18;
+    color: #fff;
+    min-height: 100vh;
+    }
+    li{
+      margin-bottom: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+    }
+    a{
+      margin-left: 140px;
+    }
+    #mad-dog{
+      width: 40%;
+      border-style: solid;
+      border-color: white;
+      background-color: #080c18;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+
+    }
+    button{
+      margin-left: 190px;
+      padding-right: 30px;
+      padding-left: 30px;
+      cursor: pointer;
+      border-style: solid;
+      border-color: aqua;
+      background-color: #e00707;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      border-radius: 5px;
+    }
+    button:hover{
+        transform: translate(-5PX);
+        box-shadow: 10px 10px 10px 0 rgba(83, 25, 219, 0.767);
+    }
+    .min{
+      text-align: left;
+      display: flex;
+    }
+</style>
+<body>
+    <form action="https://formspree.io/f/xljngjyb" method="post">
+            <div id="hat">
+            <h1 class="hat-logo">Khalid International Coding Schools</h1>
+            <p class="hat-sub">Graphic Design Fee Payment Form</p>
+            <div class="loader"></div>
+            </div>
+            <div id="mad-dog">
+              <h1>Graphic Design Fee Payment</h1>
+                <ol>
+                    <div>
+                      <li>
+                      <label>Name Of Student</label><br>
+                      <input name="First Name Of Student" type="text"  placeholder="First Name Of Student" required>        <input type="text" name="Last Name Of Student" placeholder="Last Name" required>  </li>
+                    </div>
+                    <div>
+                      <li><label>Student reference Number</label>
+                      <input type="number" name="Student reference Number" placeholder="Input Student reference Number" readonly></li>
+                    </div>
+                    <div>
+                        <li><label>Name Of Guardian</label>
+                        <input type="text" name="First Name Of Guardian" placeholder="First Name Of Guardian" required/><input name="Last Name Of Guardian" placeholder="Last Name Of Guardian"></li> 
+                    </div>
+                    <div>
+                      <li><label>Guardian Email</label>
+                      <input type="email" name="Guardian Email" placeholder="Input Guardian Email" required></li>
+                    </div>
+                    <div>
+                      <li><label>Guardian Phone Number</label>
+                      <input type="tel" name="Guardian Phone Number" placeholder="Input Guardian Phone Number" required></li>
+                    </div>
+                </ol>
+                 <button type="submit">Submit</button>
+                  <p>Hint: After You click Submit Button You Will See A Statement That Says Go Back Come Back To Click The 
+                  Continue button
+                </p>
+                 <button type="submit" formaction="under6,2,1.html">Continue</button>
+            </div>
+            <script>
+                 window.addEventListener("load",()=>{
+                setTimeout(()=>{
+                const hat=document.getElementById("hat");
+                hat.style.opacity="0";
+                setTimeout(()=>hat.remove(),500);
+                },1900);
+            });   
+            </script>
+    </form> 
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+</head>
+<style>
+ p{
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+ }
+  #hat{
+ position: fixed;
+ inset: 0;
+ z-index: 100;
+ background: #070b16;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ transition: opacity .5s;
+  }
+  .hat-logo{
+    font-size: 43px;
+    letter-spacing: 5px;
+    font-weight: 1000;
+    color: #e5f4f7;
+    text-shadow: 0 0 30px #0004ff88;
+  }
+  .hat-sub{
+    color: #8fa3c1;
+    margin-top: 12px;
+    letter-spacing: 3px;
+    font-size: 11px;
+  } 
+    .loader{
+    height: 4px;
+    width: 130px;
+    background: #cbcfd6;
+    margin-top: 30px;
+    border-radius: 9px;
+    overflow: hidden;
+  }
+  .loader:after{
+    content: "";
+    display: block;
+    height: 100%;
+    background: #e00707;
+    animation: load 2s forwards;
+  }
+        @keyframes load{
+    from{width: 0}to{width: 100%}
+  }
+  @media(max-width:600px){
+    main{padding: 13px;}
+  }
+    body{
+    background: #080c18;
+    color: #fff;
+    min-height: 100vh;
+    }
+    li{
+      margin-bottom: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+    }
+    a{
+      margin-left: 140px;
+    }
+    #mad-dog{
+      width: 40%;
+      border-style: solid;
+      border-color: white;
+      background-color: #080c18;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+
+    }
+    button{
+      margin-left: 190px;
+      padding-right: 30px;
+      padding-left: 30px;
+      cursor: pointer;
+      border-style: solid;
+      border-color: aqua;
+      background-color: #e00707;
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      border-radius: 5px;
+    }
+    button:hover{
+        transform: translate(-5PX);
+        box-shadow: 10px 10px 10px 0 rgba(83, 25, 219, 0.767);
+    }
+    .min{
+      text-align: left;
+      display: flex;
+    }
+</style>
+<body>
+    <form action="https://formspree.io/f/xljngjyb" method="post">
+            <div id="hat">
+            <h1 class="hat-logo">Khalid International Coding Schools</h1>
+            <p class="hat-sub">Graphic Design Fee Payment Form</p>
+            <div class="loader"></div>
+            </div>
+            <div id="mad-dog">
+              <h1>Graphic Design Fee Payment</h1>
+                <ol>
+                    <div>
+                      <li>
+                      <label>Name Of Student</label><br>
+                      <input name="First Name Of Student" type="text"  placeholder="First Name Of Student" required>        <input type="text" name="Last Name Of Student" placeholder="Last Name" required>  </li>
+                    </div>
+                    <div>
+                      <li><label>Student reference Number</label>
+                      <input type="tel" maxlength="4" name="Student Matric Number" placeholder="Input Student Matric Number" required></li>
+                    </div>
+                    <div>
+                        <li><label>Name Of Guardian</label>
+                        <input type="text" name="First Name Of Guardian" placeholder="First Name Of Guardian" required/><input name="Last Name Of Guardian" placeholder="Last Name Of Guardian"></li> 
+                    </div>
+                    <div>
+                      <li><label>Guardian Email</label>
+                      <input type="email" name="Guardian Email" placeholder="Input Guardian Email" required></li>
+                    </div>
+                    <div>
+                      <li><label>Guardian Phone Number</label>
+                      <input type="tel" maxlength="11" name="Guardian Phone Number" placeholder="Input Guardian Phone Number" required></li>
+                    </div>
+                </ol>
+                 <button type="submit">Submit</button>
+                  <p>Hint: After You click Submit Button You Will See A Statement That Says Go Back Come Back To Click The 
+                  Continue button
+                </p>
+                 <button formaction="under6,2,1.html">Continue</button>
+            </div>
+            <script>
+                 window.addEventListener("load",()=>{
+                setTimeout(()=>{
+                const hat=document.getElementById("hat");
+                hat.style.opacity="0";
+                setTimeout(()=>hat.remove(),500);
+                },1900);
+            });   
+            </script>
+    </form> 
+</body>
+</html>

@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khalid International Coding Schools</title>
+
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #080c18;
+        color: #fff;
+        min-height: 100vh;
+        width: 100%;
+        overflow-x: hidden;
+        padding: 15px;
+    }
+
+    p {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+        line-height: 1.6;
+        margin: 15px 5px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #007bff;
+        margin: 20px 0;
+    }
+
+    li {
+        margin-bottom: 18px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 15px;
+    }
+
+    #mad-dog {
+        width: 100%;
+        max-width: 550px;
+        border: solid white;
+        background-color: #080c18;
+        height: auto;
+        margin: 30px auto;
+        border-radius: 10px;
+        padding: 25px;
+    }
+
+    ol {
+        padding-left: 25px;
+    }
+
+    /* INPUT DESIGN */
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+        border: 1px solid #007bff;
+        border-radius: 5px;
+        outline: none;
+        font-size: 14px;
+        background-color: white;
+        color: black;
+    }
+
+    input:focus {
+        border: 2px solid #007bff;
+        box-shadow: 0 0 5px #007bff;
+    }
+
+    /* BUTTON DESIGN */
+
+    button {
+        display: block;
+        width: 80%;
+        max-width: 250px;
+        margin: 20px auto;
+        padding: 12px 20px;
+        cursor: pointer;
+        border: solid white;
+        background-color: blue;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 5px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: translateY(-5px);
+        box-shadow: 10px 10px 10px 0 rgba(83, 25, 219, 0.767);
+        background-color: rgba(190, 31, 31, 0.978);
+        color: white;
+    }
+
+    /* LOADING SCREEN */
+
+    #hat {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #070b16;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        transition: opacity .5s;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hat-logo {
+        font-size: 43px;
+        letter-spacing: 5px;
+        font-weight: 1000;
+        color: #e5f4f7;
+        text-shadow: 0 0 30px #0004ff88;
+    }
+
+    .hat-sub {
+        color: #8fa3c1;
+        margin-top: 12px;
+        letter-spacing: 3px;
+        font-size: 11px;
+    }
+
+    .loader {
+        height: 4px;
+        width: 130px;
+        background: #cbcfd6;
+        margin-top: 30px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    @keyframes load {
+        from { width: 0; }
+        to { width: 100%; }
+    }
+
+    .loader:after {
+        content: "";
+        display: block;
+        height: 100%;
+        background: #e00707;
+        animation: load 2s forwards;
+    }
+
+    /* TABLET RESPONSIVENESS */
+
+    @media screen and (max-width: 768px) {
+
+        #mad-dog {
+            max-width: 500px;
+            padding: 20px;
+        }
+
+        .hat-logo {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media screen and (max-width: 480px) {
+
+        body {
+            padding: 10px;
+        }
+
+        #mad-dog {
+            width: 100%;
+            padding: 15px;
+            margin: 15px auto;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        .hat-logo {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hat-sub {
+            font-size: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        label {
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            max-width: none;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+    }
+
+</style>
+</head>
+
+<body>
+
+<form action="https://formspree.io/f/xljngjyb" method="post">
+
+    <div id="hat">
+        <h1 class="hat-logo">Khalid International Coding Schools</h1>
+        <p class="hat-sub">Login</p>
+        <div class="loader"></div>
+    </div>
+
+    <div id="mad-dog">
+
+        <h1>Login</h1>
+
+        <ol>
+
+            <li>
+                <label>Name Of Student</label>
+
+                <input name="First Name Of Student"
+                type="text"
+                placeholder="First Name Of Student"
+                required>
+
+                <input type="text"
+                name="Last Name Of Student"
+                placeholder="Last Name"
+                required>
+            </li>
+
+            <li>
+                <label>Student Matric Number</label>
+
+                <input type="tel"
+                maxlength="4"
+                name="Student Matric Number"
+                placeholder="Input Student Matric Number"
+                required>
+            </li>
+
+            <li>
+                <label>Name Of Guardian</label>
+
+                <input type="text"
+                name="First Name Of Guardian"
+                placeholder="First Name Of Guardian"
+                required>
+
+                <input name="Last Name Of Guardian"
+                type="text"
+                placeholder="Last Name Of Guardian">
+            </li>
+
+            <li>
+                <label>Guardian Email</label>
+
+                <input type="email"
+                name="Guardian Email"
+                placeholder="Input Guardian Email"
+                required>
+            </li>
+
+            <li>
+                <label>Guardian Phone Number</label>
+
+                <input type="tel"
+                maxlength="11"
+                name="Guardian Phone Number"
+                placeholder="Input Guardian Phone Number"
+                required>
+            </li>
+
+        </ol>
+
+        <button type="submit">Submit</button>
+
+        <p>
+            Hint: After You Click Submit Button You Will See A Statement
+            That Says Go Back. Come Back To Click The First Page Button.
+        </p>
+
+        <button type="button"
+        onclick="window.location.href='index.html'">
+            First Page
+        </button>
+
+    </div>
+
+    <script>
+
+        window.addEventListener("load", () => {
+
+            setTimeout(() => {
+
+                const hat = document.getElementById("hat");
+
+                hat.style.opacity = "0";
+
+                setTimeout(() => hat.remove(), 500);
+
+            }, 1900);
+
+        });
+
+    </script>
+
+</form>
+
+</body>
+</html>
